@@ -1,0 +1,25 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (84.9816ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (1.8981ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (6.9694ms)
+✔ hai lịch liền kề đều được nhận (9.8393ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (8.1992ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (4.7125ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (9.8747ms)
+✔ hủy lịch không tồn tại trả 404 (1.4115ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (8.0685ms)
+✔ GET /api/bookings?owner=... chỉ trả về lịch của đúng người đặt theo thứ tự ngày giờ (155.881ms)
+✔ đặt lặp với skipConflicts: true bỏ qua tuần trùng và chỉ lưu các tuần còn trống (12.2944ms)
+✔ đặt lặp sai số tuần trả 400 và tất cả các tuần đều trùng trả 409 (10.9316ms)
+✔ hủy theo scope following chỉ hủy từ buổi chọn trở về sau trong cùng chuỗi (11.5649ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 330.8411
